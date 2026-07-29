@@ -1,0 +1,12 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="900" rx="40" fill="#FFF9F3"/>
+  <circle cx="400" cy="360" r="220" fill="#F7D9C4"/>
+  <rect x="220" y="130" width="360" height="520" rx="40" fill="#7A3CFF"/>
+  <rect x="280" y="220" width="240" height="280" rx="24" fill="#F28C28"/>
+  <circle cx="400" cy="320" r="92" fill="#241C2D"/>
+  <path d="M288 548C316 472 384 440 480 452C520 458 548 472 568 496V686H232V618C242 586 262 560 288 548Z" fill="#241C2D"/>
+  <rect x="314" y="292" width="28" height="52" rx="14" fill="#FFF9F3"/>
+  <rect x="458" y="292" width="28" height="52" rx="14" fill="#FFF9F3"/>
+  <rect x="326" y="388" width="146" height="16" rx="8" fill="#FFF9F3"/>
+  <text x="400" y="780" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#241C2D">Portrait Placeholder</text>
+</svg>

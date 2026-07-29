@@ -1,0 +1,11 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="760" rx="36" fill="#FFF9F3"/>
+  <rect x="120" y="136" width="960" height="488" rx="32" fill="#FFF"/>
+  <rect x="156" y="184" width="288" height="36" rx="18" fill="#7A3CFF"/>
+  <rect x="156" y="248" width="454" height="24" rx="12" fill="#F28C28"/>
+  <rect x="156" y="286" width="370" height="24" rx="12" fill="#F28C28"/>
+  <rect x="156" y="332" width="212" height="212" rx="28" fill="#241C2D"/>
+  <rect x="404" y="332" width="320" height="212" rx="28" fill="#F7D9C4"/>
+  <rect x="756" y="332" width="288" height="212" rx="28" fill="#F7EBFF"/>
+  <text x="600" y="706" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" fill="#241C2D">Editorial Portfolio Preview</text>
+</svg>
